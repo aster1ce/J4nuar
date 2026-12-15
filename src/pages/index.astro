@@ -1,16 +1,138 @@
 ---
+import Navbar from '../components/Navbar.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kean - Portofolio</title>
+  </head>
+  <body>
+
+	<Navbar />
+
+    <main>
+      <section class="hero">
+        <h1>Halo, saya Kean</h1>
+        <p>
+          Fokus pada infrastruktur jaringan, otomatisasi Linux, dan keamanan
+          sistem.
+        </p>
+      </section>
+
+      <section id="keahlian" class="container">
+        <h2>Bidang Fokus</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Networking</h3>
+            <p>Konfigurasi routing, VLAN, dan manajemen firewall.</p>
+          </div>
+          <div class="card">
+            <h3>Linux & Python</h3>
+            <p>Administrasi server dan skrip otomatisasi harian.</p>
+          </div>
+          <div class="card">
+            <h3>Web Security</h3>
+            <p>Pengujian celah keamanan web dan pengamanan sistem.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak">
+      <p>&copy; 2026 Kean. Dibangun dari nol.</p>
+    </footer>
+  </body>
 </html>
+
+<style>
+  /* 1. Reset bawaan browser biar jaraknya akurat */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+  }
+
+  /* 2. Warna latar dan teks utama */
+  body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+  }
+
+  /* 3. Bikin logo di kiri dan menu di kanan pakai Flexbox */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    border-bottom: 1px solid #1e293b;
+  }
+
+  .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #38bdf8;
+  }
+
+  nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 1.5rem;
+  }
+
+  /* 4. Bagian Hero (Perkenalan) di tengah */
+  .hero {
+    text-align: center;
+    padding: 5rem 10%;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+  }
+
+  /* 5. Bikin 3 kartu berjejer rapi pakai CSS Grid */
+  .container {
+    padding: 3rem 10%;
+  }
+
+  .container h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .card {
+    background-color: #1e293b;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #334155;
+  }
+
+  .card h3 {
+    color: #38bdf8;
+    margin-bottom: 0.5rem;
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    border-top: 1px solid #1e293b;
+    color: #64748b;
+  }
+</style>
